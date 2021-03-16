@@ -3,7 +3,7 @@
 The user often needs actionable data when researching the following during BOM analysis. 
 Using CQ tools, we can provide the data; 
 
-However, it can't make alerts to the user when actions are needed. Competitor, [https://luminovo.ai/](Luminovo AI)'s UX is magical - the user knew where data was pulled, if incomplete records were filled in, and highlighted to the user where the action was needed. 
+However, it can't make alerts to the user when actions are needed. Competitor, [Luminovo](https://luminovo.ai/) AI's UX is magical - the user knew where data was pulled, if incomplete records were filled in, and highlighted to the user where the action was needed. 
 
 * Lifecycle stage: after "Scrub BOM" runs, how do we flag problem parts to the customer?
 * Description: if there is no description, can the user update the column with the data pulled? Or Can I compare what was loaded with my BOM to what the suppliers returned? 
