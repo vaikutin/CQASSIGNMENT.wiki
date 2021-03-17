@@ -17,3 +17,6 @@ The user can know which [[line items|line items]] has [[issues|issues]], see iss
 # [[Highlight]] [[line items|line items]] with an issue in [[the lifecycle status]].
 # [[Indicate]] alternative [[MPNs]] are suggested.
 # [[Display comparison]] between [[web description]] vs [[imported description]].
+
+===🗄UX Flows🛠===
+[[Open UX flows|https://overflow.io/s/F5N9XM87]]
