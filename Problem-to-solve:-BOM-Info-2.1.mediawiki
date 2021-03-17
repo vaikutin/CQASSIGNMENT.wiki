@@ -1,5 +1,5 @@
 ==BOM Info 2.1==
-===Background===
+===👩‍💻Background👨‍💻===
 The user often needs to take action on data from BOM analysis result. Competitor, [[Luminovo|https://luminovo.ai/]] AI's UX is magical - After new data is pulled, the user will be able to know if incomplete records were filled in, or an action is needed by highlighted. 
 However, [[CQ|https://app.calcuquote.com/]] can't make alerts to the user when actions are needed for now.
 
