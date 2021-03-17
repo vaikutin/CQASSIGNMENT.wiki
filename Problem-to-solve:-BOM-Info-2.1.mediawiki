@@ -4,17 +4,16 @@ The user often needs to take action on data from BOM analysis result. Competitor
 However, [[current version]] of [[CQ|https://app.calcuquote.com/]] can't make alerts to the user when actions are needed for now.
 
 ===🎯The goal🏆===
-The user can know which [[line item|line item]] has [[issues|issues]], see issue from BOM list and then the user can make an action to resolve it.
+The user can know which [[line items|line items]] has [[issues|issues]], see issue from BOM list and then the user can make an action to resolve it.
 
 ===🕹Use cases📋===
-# The user can choose to list MPNs with issues or all MPNs.
+# The user can choose to list [[MPNs]] with issues or all MPNs.
 # The user can see class of issues by [[severity]].
-# The user can click a MPN with issues to see what is [[alerting issue]].
+# The user can click a [[MPNs|MPN]] with issues to see what is [[alerting issue]].
 # The user can make an [[action]] from issue [[detail screen]].
 # The user have to resolve a [[mandatory required action|mandatory requirement]] to proceed before.
 
 ===🗄Features🛠===
-# Highlight lines in orange where the lifecycle status is an issue
-# Highlight text in green where we pull in data - i.e. when MFGR is blank initially and by using the tools in CQ, we supplied a missing record. 
-# Add an icon indicating where MPNs are suggested
-# Allow the user to compare web description vs imported description
+# [[Highlight]] [[line items|line items]] with an issue in [[the lifecycle status]].
+# [[Indicate]] alternative [[MPNs]] are suggested.
+# [[Display comparison]] between [[web description]] vs [[imported description]].
