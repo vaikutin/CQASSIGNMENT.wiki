@@ -3,17 +3,17 @@
 The user often needs to take action on data from BOM analysis result. Competitor, [[Luminovo|https://luminovo.ai/]] AI's UX is magical - After new data is pulled, the user will be able to know if incomplete records were filled in, or an action is needed by highlighted. 
 However, [[current version]] of [[CQ|https://app.calcuquote.com/]] can't make alerts to the user when actions are needed for now.
 
-===The goal===
+===🎯The goal🏆===
 The user can know which [[line item|line item]] has [[issues|issues]], see issue from BOM list and then the user can make an action to resolve it.
 
-===Use cases===
+===🕹Use cases📋===
 # The user can choose to list MPNs with issues or all MPNs.
 # The user can see class of issues by [[severity]].
 # The user can click a MPN with issues to see what is [[alerting issue]].
 # The user can make an [[action]] from issue [[detail screen]].
 # The user have to resolve a [[mandatory required action|mandatory requirement]] to proceed before.
 
-===Features===
+===🗄Features🛠===
 # Highlight lines in orange where the lifecycle status is an issue
 # Highlight text in green where we pull in data - i.e. when MFGR is blank initially and by using the tools in CQ, we supplied a missing record. 
 # Add an icon indicating where MPNs are suggested
