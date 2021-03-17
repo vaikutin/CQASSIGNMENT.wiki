@@ -1,0 +1,4 @@
+Hi, this is an assignment to show Alf's design ability for CalcuQuote.
+It is just for evaluation purpose. Mar. 2021.
+
+[[BOM info 2.1]]
