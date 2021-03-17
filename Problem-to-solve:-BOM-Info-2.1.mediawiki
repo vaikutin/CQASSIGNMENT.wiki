@@ -1,5 +1,3 @@
-[[image:Alternative-Colour-Logo@3x.png|50px]]
-
 ==BOM Info 2.1==
 
 * Background
