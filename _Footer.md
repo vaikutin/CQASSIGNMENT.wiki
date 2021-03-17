@@ -1,1 +1,1 @@
-_Designer: Alf Bae, Mar. 2021_
+_Designer: [Alf Bae](https://www.notion.so/Alf-Bae-s-CV-848d7043a0f9493dbe41a69ab35d74e0), Mar. 2021_
