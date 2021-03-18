@@ -23,6 +23,9 @@ The user can know which [[line items|line items]] has [[issues|issues]], see iss
 ===💡MPN Life Cycle🚥===
 [[Life Cycle Proposal]]
 
+===💡Mockup🚥===
+[[MPN issue mockup design]]
+
 ===🔗UX Flows🧱===
 [[Open UX flows|https://overflow.io/s/F5N9XM87]]
 
