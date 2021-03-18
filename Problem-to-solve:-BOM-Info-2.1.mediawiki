@@ -26,8 +26,8 @@ The user can know which [[line items|line items]] has [[issues|issues]], see iss
 ===💡Mockup🚥===
 [[MPN issue mockup design]]
 
-===🔗UX Flows🧱===
-[[Open UX flows|https://overflow.io/s/F5N9XM87]]
+===🔗UI Screen (Under Development)🧱===
+[[BOM Screen mockup rendering|https://zpl.io/Vq7XAxJ]]
 
 ===💻References📖===
 1. [[SAP ERP documentation|http://saphelp.ucc.ovgu.de/NW750/EN/6f/80b65334e6b54ce10000000a174cb4/frameset.htm]]
