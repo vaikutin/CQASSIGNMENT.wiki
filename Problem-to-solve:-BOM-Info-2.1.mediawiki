@@ -20,9 +20,12 @@ The user can know which [[line items|line items]] has [[issues|issues]], see iss
 ## [[Indicate]] alternative [[MPNs]] are suggested.
 ## [[Display comparison]] between [[web description]] vs [[imported description]].
 
+===💡MPN Life Cycle🚥===
+[[Life Cycle Proposal]]
+
 ===🔗UX Flows🧱===
 [[Open UX flows|https://overflow.io/s/F5N9XM87]]
 
 ===💻References📖===
-[[SAP ERP documentation|http://saphelp.ucc.ovgu.de/NW750/EN/6f/80b65334e6b54ce10000000a174cb4/frameset.htm]]
-[[Is DevOps Driving the Future of UX Design?|https://www.wired.com/insights/2015/01/is-devops-driving-the-future-of-ux-design]]
+1. [[SAP ERP documentation|http://saphelp.ucc.ovgu.de/NW750/EN/6f/80b65334e6b54ce10000000a174cb4/frameset.htm]]
+2. [[Devops and UX|https://www.wired.com/insights/2015/01/is-devops-driving-the-future-of-ux-design/]]
