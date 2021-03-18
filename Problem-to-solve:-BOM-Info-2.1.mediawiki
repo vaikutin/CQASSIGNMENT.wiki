@@ -10,15 +10,15 @@ The user can know which [[line items|line items]] has [[issues|issues]], see iss
 # The user can choose to list [[MPNs]] with issues or all MPNs.
 # The user can see class of issues by [[severity]].
 # The user can click a [[MPNs|MPN]] with issues to see what is alerting [[issues|issues]].
-# The user can make an [[action]] from issue [[detail screen]].
+# The user can make an action from issue detail screen.
 # The user have to resolve a [[mandatory required action|mandatory requirement]] to proceed before.
 
 ===🗄Features🛠===
-# [[Highlight]] [[line items|line items]] with an issue.
+# [[MPN issue mockup design|Highlight]] [[line items|line items]] with an issue.
 # For a MPN [[line items|line items]] with [[issues|issues]]:
 ## [[MPN issue mockup design|Indicate]] what kinds of [[issues|issues]] are raised.
 ## [[MPN issue mockup design|Indicate]] alternative [[MPNs]] are suggested.
-## [[Display comparison]] between [[web description]] vs [[imported description]].
+## [[MPN issue mockup design|Display comparison]] between web description vs imported description.
 
 ===💡MPN Life Cycle🚥===
 [[Life Cycle Proposal]]
